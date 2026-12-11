@@ -1,0 +1,1187 @@
+[
+  [
+    "level0:61",
+    "raw@32",
+    "Horizontal"
+  ],
+  [
+    "level0:61",
+    "raw@48",
+    "Vertical"
+  ],
+  [
+    "level0:61",
+    "raw@60",
+    "Submit"
+  ],
+  [
+    "level0:61",
+    "raw@72",
+    "Cancel"
+  ],
+  [
+    "level0:67",
+    "raw@224",
+    "Normal"
+  ],
+  [
+    "level0:67",
+    "raw@236",
+    "Highlighted"
+  ],
+  [
+    "level0:67",
+    "raw@252",
+    "Pressed"
+  ],
+  [
+    "level0:67",
+    "raw@264",
+    "Selected"
+  ],
+  [
+    "level0:67",
+    "raw@276",
+    "Disabled"
+  ],
+  [
+    "level0:67",
+    "raw@320",
+    "Exit"
+  ],
+  [
+    "level0:67",
+    "raw@344",
+    "UnityEngine.Object, UnityEngine"
+  ],
+  [
+    "level0:71",
+    "raw@224",
+    "Normal"
+  ],
+  [
+    "level0:71",
+    "raw@236",
+    "Highlighted"
+  ],
+  [
+    "level0:71",
+    "raw@252",
+    "Pressed"
+  ],
+  [
+    "level0:71",
+    "raw@264",
+    "Selected"
+  ],
+  [
+    "level0:71",
+    "raw@276",
+    "Disabled"
+  ],
+  [
+    "level0:71",
+    "raw@320",
+    "Play"
+  ],
+  [
+    "level0:71",
+    "raw@344",
+    "UnityEngine.Object, UnityEngine"
+  ],
+  [
+    "level1:891",
+    "raw@68",
+    "Nyaaa~"
+  ],
+  [
+    "level1:895",
+    "raw@224",
+    "Normal"
+  ],
+  [
+    "level1:895",
+    "raw@236",
+    "Highlighted"
+  ],
+  [
+    "level1:895",
+    "raw@252",
+    "Pressed"
+  ],
+  [
+    "level1:895",
+    "raw@264",
+    "Selected"
+  ],
+  [
+    "level1:895",
+    "raw@276",
+    "Disabled"
+  ],
+  [
+    "level1:895",
+    "raw@320",
+    "DisplayNextSentence"
+  ],
+  [
+    "level1:895",
+    "raw@360",
+    "UnityEngine.Object, UnityEngine"
+  ],
+  [
+    "level1:897",
+    "raw@224",
+    "Normal"
+  ],
+  [
+    "level1:897",
+    "raw@236",
+    "Highlighted"
+  ],
+  [
+    "level1:897",
+    "raw@252",
+    "Pressed"
+  ],
+  [
+    "level1:897",
+    "raw@264",
+    "Selected"
+  ],
+  [
+    "level1:897",
+    "raw@276",
+    "Disabled"
+  ],
+  [
+    "level1:897",
+    "raw@320",
+    "Resume"
+  ],
+  [
+    "level1:897",
+    "raw@348",
+    "UnityEngine.Object, UnityEngine"
+  ],
+  [
+    "level1:905",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:905",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:909",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:909",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:933",
+    "raw@40",
+    "An unopened bag of fish food. \nMy ghostly fingernails aren't \nsharp enough to rip it open."
+  ],
+  [
+    "level1:933",
+    "raw@136",
+    "At this rate, even poor Goldie \nwill starve..."
+  ],
+  [
+    "level1:934",
+    "raw@40",
+    "A pot of catnip. Some of my cats \nreally go wild for it."
+  ],
+  [
+    "level1:940",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:940",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:943",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:943",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:962",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:962",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:965",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:965",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:968",
+    "raw@32",
+    "Horizontal"
+  ],
+  [
+    "level1:968",
+    "raw@48",
+    "Vertical"
+  ],
+  [
+    "level1:968",
+    "raw@60",
+    "Submit"
+  ],
+  [
+    "level1:968",
+    "raw@72",
+    "Cancel"
+  ],
+  [
+    "level1:969",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:969",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:971",
+    "raw@40",
+    "Oh my goodness gracious! How \nclumsy of me. Reading is more \ndangerous than I thought."
+  ],
+  [
+    "level1:971",
+    "raw@132",
+    "Oh no... What about my precious \nkitties! Stuck in this apartment, \nhow will they survive?"
+  ],
+  [
+    "level1:971",
+    "raw@228",
+    "I must get the front door open so \nthey can run free!"
+  ],
+  [
+    "level1:971",
+    "raw@288",
+    "In my favourite horror stories, \nghosts can communicate by \ninfluencing their environment..."
+  ],
+  [
+    "level1:971",
+    "raw@384",
+    "Let me see if there's anything in \nthe room that can help."
+  ],
+  [
+    "level1:979",
+    "raw@224",
+    "Normal"
+  ],
+  [
+    "level1:979",
+    "raw@236",
+    "Highlighted"
+  ],
+  [
+    "level1:979",
+    "raw@252",
+    "Pressed"
+  ],
+  [
+    "level1:979",
+    "raw@264",
+    "Selected"
+  ],
+  [
+    "level1:979",
+    "raw@276",
+    "Disabled"
+  ],
+  [
+    "level1:979",
+    "raw@320",
+    "QuitGame"
+  ],
+  [
+    "level1:979",
+    "raw@348",
+    "UnityEngine.Object, UnityEngine"
+  ],
+  [
+    "level1:1003",
+    "raw@40",
+    "This is Geoffrey! He\u2019s such a \nclever boy - but easily spooked."
+  ],
+  [
+    "level1:1003",
+    "raw@112",
+    "That might make him the \neasiest cat to influence..."
+  ],
+  [
+    "level1:1004",
+    "raw@40",
+    "Ah, Baroness. She sure does like \nthe TV, especially when I\u2019m \nwatching my baking shows."
+  ],
+  [
+    "level1:1016",
+    "raw@40",
+    "She's so concentrated, it's like the rest of the world doesn't even exist."
+  ],
+  [
+    "level1:1031",
+    "raw@40",
+    "Oh dear, poor Goldie."
+  ],
+  [
+    "level1:1038",
+    "raw@40",
+    "RIP to us both."
+  ],
+  [
+    "level1:1072",
+    "raw@40",
+    "It's empty. And too heavy for \nme to move."
+  ],
+  [
+    "level1:1073",
+    "raw@40",
+    "The only way out. If only my \npoltergeist powers were strong \nenough to open it!"
+  ],
+  [
+    "level1:1074",
+    "raw@40",
+    "This sofa was too big for me to \nmove even back when I was alive."
+  ],
+  [
+    "level1:1075",
+    "raw@40",
+    "This used to be my hand... I will \nmiss petting my cats."
+  ],
+  [
+    "level1:1076",
+    "raw@40",
+    "Ghost don't show up in mirrors. \nThe more you know."
+  ],
+  [
+    "level1:1077",
+    "raw@40",
+    "This tin of beans is a heavy one! \nI can't move it. Is this what \nthey mean by superfood?"
+  ],
+  [
+    "level1:1078",
+    "raw@40",
+    "So cute! My taste in decorations \nwas impeccable till the very end."
+  ],
+  [
+    "level1:1079",
+    "raw@40",
+    "It\u2019s too stiff - I don\u2019t have \nenough strength to open it."
+  ],
+  [
+    "level1:1079",
+    "raw@108",
+    "This is a job for someone who \nis still in the land of the living!"
+  ],
+  [
+    "level1:1080",
+    "raw@40",
+    "I\u2019m too weak to open these. \nHow will my cats eat, now? \nThey don't have thumbs..."
+  ],
+  [
+    "level1:1081",
+    "raw@40",
+    "Shampoo for me, shampoo for \nthe kitties."
+  ],
+  [
+    "level1:1082",
+    "raw@40",
+    "Deborah is probably looking for \nleftover treats from her last \ntrip to the vet..."
+  ],
+  [
+    "level1:1083",
+    "raw@40",
+    "Ah, I think that\u2019s Pickle in \nthere. She\u2019s a very fussy eater."
+  ],
+  [
+    "level1:1084",
+    "raw@40",
+    "It's important to have enough \nlitter boxes. Nobody wants to queue."
+  ],
+  [
+    "level1:1085",
+    "raw@40",
+    "Rufus! What a cutie. He has \nthe softest fur!"
+  ],
+  [
+    "level1:1086",
+    "raw@40",
+    "These are too heavy."
+  ],
+  [
+    "level1:1087",
+    "raw@40",
+    "Outside, life goes on. How long \nwill it take for my neighbours to \nrealise I'm gone?"
+  ],
+  [
+    "level1:1088",
+    "raw@40",
+    "Looks like Edgar is having a \nsnooze. His favourite nap times \nare mid-morning, noon,"
+  ],
+  [
+    "level1:1088",
+    "raw@132",
+    "early afternoon, late afternoon \nand mid-evening."
+  ],
+  [
+    "level1:1088",
+    "raw@188",
+    "He sleeps most of the night too."
+  ],
+  [
+    "level1:1089",
+    "raw@40",
+    "That\u2019s Pumpkin. I wish she \nwould try and get along with the \nother kitties,"
+  ],
+  [
+    "level1:1089",
+    "raw@124",
+    "but there's just no taming that \nlittle missy!"
+  ],
+  [
+    "level1:1090",
+    "raw@40",
+    "I can\u2019t see these being helpful \nright now."
+  ],
+  [
+    "level1:1091",
+    "raw@40",
+    "Good job, Geoffrey!"
+  ],
+  [
+    "level1:1092",
+    "raw@40",
+    "This is where that darned \nbookshelf used to be."
+  ],
+  [
+    "level1:1092",
+    "raw@92",
+    "Maybe I should've done something \nabout the wobble a little earlier."
+  ],
+  [
+    "level1:1093",
+    "raw@40",
+    "Oh dear. What a mess."
+  ],
+  [
+    "level1:1093",
+    "raw@68",
+    "But nevermind that - I need to \nfind a way to help my precious \nkitties escape the apartment!"
+  ],
+  [
+    "level1:1094",
+    "raw@40",
+    "There\u2019s no way I have enough \nghostly strength to move this bed!"
+  ],
+  [
+    "level1:1095",
+    "raw@40",
+    "I never would have kept all these \nheavy books if I\u2019d known how \ndangerous they were!"
+  ],
+  [
+    "level1:1096",
+    "raw@40",
+    "Oh hello there, Mr Spock. He\u2019s \nusually quite shy, but catnip \nturns him into a bit of a rascal."
+  ],
+  [
+    "level1:1096",
+    "raw@144",
+    "Last week he tore up my new \ncurtains!"
+  ],
+  [
+    "level1:1097",
+    "raw@40",
+    "A popular spot for cat naps! I \ncan\u2019t move it though."
+  ],
+  [
+    "level1:1098",
+    "raw@40",
+    "I\u2019m too weak to open this. \nAerobic exercises clearly don't \ncarry over to the afterlife."
+  ],
+  [
+    "level1:1099",
+    "raw@40",
+    "It won't budge."
+  ],
+  [
+    "level1:1100",
+    "raw@40",
+    "My ghost powers don't seem \nto be strong enough to open \ndoors."
+  ],
+  [
+    "level1:1101",
+    "raw@40",
+    "Nothing useful here, I\u2019m afraid. \nOnly my favourite issues of Cats Weekly."
+  ],
+  [
+    "level1:1102",
+    "raw@40",
+    "It's Sniffles! He likes chilling \nin the bathroom. I wish I could \ngive him a cuddle!"
+  ],
+  [
+    "level1:1103",
+    "raw@40",
+    "There\u2019s no way I have enough \npower to open these heavy doors!"
+  ],
+  [
+    "level1:1104",
+    "raw@40",
+    "Ponyo and Clancy. They both \nlove it in the hammock. I don\u2019t \nblame them. It looks very cosy."
+  ],
+  [
+    "level1:1105",
+    "raw@40",
+    "Family photos! What precious \nmemories."
+  ],
+  [
+    "level1:1105",
+    "raw@84",
+    "I do hope my sweet babies find a \nnew home now that I'm gone."
+  ],
+  [
+    "level1:1106",
+    "raw@40",
+    "Rose-scented kitty litter. Smells \nmore like old candy floss, but \nthe cats like it."
+  ],
+  [
+    "level1:1107",
+    "raw@40",
+    "It's important to have enough \nlitter boxes. Nobody wants to queue."
+  ],
+  [
+    "level1:1108",
+    "raw@40",
+    "This knitting basket is a bit too \nheavy for me to push. I\u2019m sure \nsomeone stronger could manage..."
+  ],
+  [
+    "level1:1109",
+    "raw@40",
+    "That\u2019s Fredrick. He\u2019s a very \nsleepy boy."
+  ],
+  [
+    "level1:1109",
+    "raw@92",
+    "Usually I can only get his \nattention if there\u2019s tasty food \ninvolved!"
+  ],
+  [
+    "level1:1110",
+    "raw@40",
+    "This toilet had a lot of plumbing \nissues. At least it's no longer \nup to me to fix it!"
+  ],
+  [
+    "level2:68",
+    "raw@32",
+    "Horizontal"
+  ],
+  [
+    "level2:68",
+    "raw@48",
+    "Vertical"
+  ],
+  [
+    "level2:68",
+    "raw@60",
+    "Submit"
+  ],
+  [
+    "level2:68",
+    "raw@72",
+    "Cancel"
+  ],
+  [
+    "resources.assets:24",
+    ".m_Name",
+    "LineBreaking Leading Characters"
+  ],
+  [
+    "resources.assets:24",
+    ".m_Script",
+    "([\uff5b\u3014\u3008\u300a\u300c\u300e\u3010\u3018\u3016\u301d\u2018\u201c\uff5f\u00ab$\u2014\u2026\u2025\u3033\u3034\u3035\\\uff3b\uff08{\u00a3\u00a5\"\u3005\u3007\u3009\u300b\u300d\uff04\uff60\uffe5\uffe6 #"
+  ],
+  [
+    "resources.assets:25",
+    ".m_Name",
+    "LineBreaking Following Characters"
+  ],
+  [
+    "resources.assets:25",
+    ".m_Script",
+    ")]\uff5d\u3015\u3009\u300b\u300d\u300f\u3011\u3019\u3017\u301f\u2019\u201d\uff60\u00bb\u30fd\u30fe\u30fc\u30a1\u30a3\u30a5\u30a7\u30a9\u30c3\u30e3\u30e5\u30e7\u30ee\u30f5\u30f6\u3041\u3043\u3045\u3047\u3049\u3063\u3083\u3085\u3087\u308e\u3095\u3096\u31f0\u31f1\u31f2\u31f3\u31f4\u31f5\u31f6\u31f7\u31f8\u31f9\u31fa\u31fb\u31fc\u31fd\u31fe\u31ff\u3005\u303b\u2010\u30a0\u2013\u301c?!\u203c\u2047\u2048\u2049\u30fb\u3001%,.:;\u3002\uff01\uff1f\uff3d\uff09\uff1a\uff1b\uff1d}\u00a2\u00b0\"\u2020\u2021\u2103\u3006\uff05\uff0c\uff0e"
+  ],
+  [
+    "resources.assets:30",
+    "raw@28",
+    "Gold"
+  ],
+  [
+    "resources.assets:31",
+    "raw@28",
+    "LiberationSans SDF - Fallback"
+  ],
+  [
+    "resources.assets:31",
+    "raw@96",
+    "e3265ab4bf004d28a9537516768c1c75"
+  ],
+  [
+    "resources.assets:31",
+    "raw@148",
+    "Liberation Sans"
+  ],
+  [
+    "resources.assets:31",
+    "raw@168",
+    "Regular"
+  ],
+  [
+    "resources.assets:31",
+    "raw@300",
+    "Liberation Sans"
+  ],
+  [
+    "resources.assets:31",
+    "raw@452",
+    "e3265ab4bf004d28a9537516768c1c75"
+  ],
+  [
+    "resources.assets:31",
+    "raw@572",
+    "8f586378b4e144a9851e7b34d9b748ee"
+  ],
+  [
+    "resources.assets:32",
+    "raw@28",
+    "LiberationSans SDF"
+  ],
+  [
+    "resources.assets:32",
+    "raw@84",
+    "e3265ab4bf004d28a9537516768c1c75"
+  ],
+  [
+    "resources.assets:32",
+    "raw@136",
+    "Liberation Sans"
+  ],
+  [
+    "resources.assets:32",
+    "raw@156",
+    "Regular"
+  ],
+  [
+    "resources.assets:32",
+    "raw@22320",
+    "Liberation Sans"
+  ],
+  [
+    "resources.assets:32",
+    "raw@27060",
+    "e3265ab4bf004d28a9537516768c1c75"
+  ],
+  [
+    "resources.assets:32",
+    "raw@27180",
+    "8f586378b4e144a9851e7b34d9b748ee"
+  ],
+  [
+    "resources.assets:33",
+    "raw@28",
+    "VCR_OSD_MONO_1"
+  ],
+  [
+    "resources.assets:33",
+    "raw@80",
+    "7757f34cf868b0043bf869a3d246ddca"
+  ],
+  [
+    "resources.assets:33",
+    "raw@132",
+    "VCR OSD Mono"
+  ],
+  [
+    "resources.assets:33",
+    "raw@148",
+    "Regular"
+  ],
+  [
+    "resources.assets:33",
+    "raw@16608",
+    "7757f34cf868b0043bf869a3d246ddca"
+  ],
+  [
+    "resources.assets:33",
+    "raw@16672",
+    "20-7E,A0-FF,2000-200F,2012-2022,2026,202A-2030,2032-2034,2039-203A,203C,203E,2044,205E,206A-206F,20AC,2122,25A1"
+  ],
+  [
+    "resources.assets:33",
+    "raw@16788",
+    "8f586378b4e144a9851e7b34d9b748ee"
+  ],
+  [
+    "resources.assets:34",
+    "raw@28",
+    "EmojiOne"
+  ],
+  [
+    "resources.assets:34",
+    "raw@104",
+    "Smiling face with smiling eyes"
+  ],
+  [
+    "resources.assets:34",
+    "raw@160",
+    "1f60b"
+  ],
+  [
+    "resources.assets:34",
+    "raw@192",
+    "1f60d"
+  ],
+  [
+    "resources.assets:34",
+    "raw@224",
+    "1f60e"
+  ],
+  [
+    "resources.assets:34",
+    "raw@256",
+    "Grinning face"
+  ],
+  [
+    "resources.assets:34",
+    "raw@296",
+    "1f601"
+  ],
+  [
+    "resources.assets:34",
+    "raw@328",
+    "Face with tears of joy"
+  ],
+  [
+    "resources.assets:34",
+    "raw@376",
+    "1f603"
+  ],
+  [
+    "resources.assets:34",
+    "raw@408",
+    "1f604"
+  ],
+  [
+    "resources.assets:34",
+    "raw@440",
+    "1f605"
+  ],
+  [
+    "resources.assets:34",
+    "raw@472",
+    "1f606"
+  ],
+  [
+    "resources.assets:34",
+    "raw@504",
+    "1f609"
+  ],
+  [
+    "resources.assets:34",
+    "raw@536",
+    "1f618"
+  ],
+  [
+    "resources.assets:34",
+    "raw@568",
+    "1f923"
+  ],
+  [
+    "resources.assets:34",
+    "raw@600",
+    "263a"
+  ],
+  [
+    "resources.assets:34",
+    "raw@1644",
+    "Smiling face with smiling eyes"
+  ],
+  [
+    "resources.assets:34",
+    "raw@1744",
+    "1f60b"
+  ],
+  [
+    "resources.assets:34",
+    "raw@1820",
+    "1f60d"
+  ],
+  [
+    "resources.assets:34",
+    "raw@1896",
+    "1f60e"
+  ],
+  [
+    "resources.assets:34",
+    "raw@1972",
+    "Grinning face"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2056",
+    "1f601"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2132",
+    "Face with tears of joy"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2224",
+    "1f603"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2300",
+    "1f604"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2376",
+    "1f605"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2452",
+    "1f606"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2528",
+    "1f609"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2604",
+    "1f618"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2680",
+    "1f923"
+  ],
+  [
+    "resources.assets:34",
+    "raw@2756",
+    "263a"
+  ],
+  [
+    "resources.assets:35",
+    "raw@28",
+    "Default Style Sheet"
+  ],
+  [
+    "resources.assets:35",
+    "raw@56",
+    "H1"
+  ],
+  [
+    "resources.assets:35",
+    "raw@68",
+    "<size=2em><b><#40ff80>*"
+  ],
+  [
+    "resources.assets:35",
+    "raw@96",
+    "*</size></b></color>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@300",
+    "Quote"
+  ],
+  [
+    "resources.assets:35",
+    "raw@316",
+    "<i><size=75%><margin=10%>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@348",
+    "</i></size></width></margin>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@600",
+    "Link"
+  ],
+  [
+    "resources.assets:35",
+    "raw@612",
+    "<u><#40a0ff><link=\"ID_01\">"
+  ],
+  [
+    "resources.assets:35",
+    "raw@644",
+    "</u></color></link>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@856",
+    "Title"
+  ],
+  [
+    "resources.assets:35",
+    "raw@872",
+    "<size=125%><b><align=center>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@904",
+    "</size></b></align>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1124",
+    "H2"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1136",
+    "<size=1.5em><b><#4080FF>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1164",
+    "</size></b></color>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1368",
+    "H3"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1380",
+    "<size=1.17em><b><#FF8040>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1412",
+    "</size></b></color>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1620",
+    "C1"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1632",
+    "<color=#ffff40>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1652",
+    "</color>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1764",
+    "C2"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1776",
+    "<color=#ff40FF><size=125%>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@1808",
+    "</color></size>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@2000",
+    "C3"
+  ],
+  [
+    "resources.assets:35",
+    "raw@2012",
+    "<color=#80A0FF><b>"
+  ],
+  [
+    "resources.assets:35",
+    "raw@2036",
+    "</color></b>"
+  ],
+  [
+    "resources.assets:36",
+    "raw@28",
+    "TMP Settings"
+  ],
+  [
+    "resources.assets:36",
+    "raw@92",
+    "Fonts & Materials/"
+  ],
+  [
+    "resources.assets:36",
+    "raw@168",
+    "Sprite Assets/"
+  ],
+  [
+    "resources.assets:36",
+    "raw@188",
+    "Color Gradient Presets/"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@28",
+    "GameSkin"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@52",
+    "box"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@404",
+    "button"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@760",
+    "toggle"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@1116",
+    "label"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@1472",
+    "textfield"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@1832",
+    "textarea"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@2188",
+    "window"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@2544",
+    "horizontalslider"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@2908",
+    "horizontalsliderthumb"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@3280",
+    "verticalslider"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@3644",
+    "verticalsliderthumb"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@4012",
+    "horizontalscrollbar"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@4380",
+    "horizontalscrollbarthumb"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@4752",
+    "horizontalscrollbarleftbutton"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@5132",
+    "horizontalscrollbarrightbutton"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@5512",
+    "verticalscrollbar"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@5880",
+    "verticalscrollbarthumb"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@6252",
+    "verticalscrollbarupbutton"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@6628",
+    "verticalscrollbardownbutton"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@7004",
+    "scrollview"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@7368",
+    "thumb"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@7724",
+    "leftbutton"
+  ],
+  [
+    "unity default resources:11000",
+    "raw@8084",
+    "rightbutton"
+  ]
+]

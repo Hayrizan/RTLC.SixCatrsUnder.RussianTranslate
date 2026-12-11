@@ -1,0 +1,16 @@
+bin/
+obj/
+dist/
+research/
+artifacts/
+Textures/_audit/
+tools/qa/bin/
+tools/qa/obj/
+tools/font_departure_source.zip
+tools/font_comparison.png
+tools/text_runtime_decompiled.cs
+tools/text_runtime_il.txt
+tools/text_runtime_report.json
+*.log
+*.bak
+__pycache__/
